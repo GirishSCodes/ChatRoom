@@ -1,0 +1,54 @@
+# ========================
+# Build directories
+# ========================
+build/
+cmake-build-*/
+out/
+*.cmake
+
+# ========================
+# CMake generated files
+# ========================
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# ========================
+# Executables / binaries
+# ========================
+*.exe
+*.out
+*.app
+
+# ========================
+# Object files
+# ========================
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.dll
+
+# ========================
+# VS Code local settings
+# ========================
+.vscode/
+!.vscode/c_cpp_properties.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# ========================
+# OS / Editor junk
+# ========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ========================
+# Logs
+# ========================
+*.log
